@@ -5,4 +5,4 @@ Program ESP8266 with the Arduino IDE:
 * Select Board "NodeMCU 1.0 (ESP-12E Module)" did it for me.
 * Add libraries "Adafruit Unified Sensor", "DHT sensor library"
 
-Use [dweet.io](http://dweet.io) to push the sensor data (see dweet_TempHumidity.ino script in code section)
+Use [dweet.io](http://dweet.io) to push the sensor data (see [dweet_TempHumidity.ino](https://github.com/fbeckman/sensordatamap/blob/master/dweet_TempHumidity.ino) script in code section)
