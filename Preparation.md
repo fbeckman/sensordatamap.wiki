@@ -1,0 +1,6 @@
+Flash firmware to ESP8266
+Program ESP8266 with the Arduino IDE:
+* Additional Board Administration URLs: http://arduino.esp8266.com/stable/package_esp8266com_index.json
+* Select COM Port.
+* Select Board "NodeMCU 1.0 (ESP-12E Module)" did it for me.
+* Add libraries "Adafruit Unified Sensor", "DHT sensor library"
