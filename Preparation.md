@@ -1,4 +1,6 @@
-Flash firmware to ESP8266 with [ESP8266Flasher](https://github.com/nodemcu/nodemcu-flasher/blob/master/Win64/Release/ESP8266Flasher.exe?raw=true)
+Flash firmware to ESP8266 with [ESP8266Flasher](https://github.com/nodemcu/nodemcu-flasher/blob/master/Win64/Release/ESP8266Flasher.exe?raw=true),
+use custom build from [NodeMCU custom builds](https://nodemcu-build.com/)
+
 Program ESP8266 with the Arduino IDE:
 * Additional Board Administration URLs: http://arduino.esp8266.com/stable/package_esp8266com_index.json
 * Select COM Port.
