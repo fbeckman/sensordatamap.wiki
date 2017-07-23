@@ -1,5 +1,5 @@
 Flash firmware to ESP8266 with [ESP8266Flasher](https://github.com/nodemcu/nodemcu-flasher/blob/master/Win64/Release/ESP8266Flasher.exe?raw=true),
-use custom build from [NodeMCU custom builds](https://nodemcu-build.com/)
+use custom build from [NodeMCU custom builds](https://nodemcu-build.com/), 1.5.4.1-final (frozen, for 512KB modules) with the default selection is working for this project.
 
 Program ESP8266 with the Arduino IDE:
 * Additional Board Administration URLs: http://arduino.esp8266.com/stable/package_esp8266com_index.json
