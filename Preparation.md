@@ -2,7 +2,7 @@ Flash firmware to ESP8266 with [ESP8266Flasher](https://github.com/nodemcu/nodem
 use custom build from [NodeMCU custom builds](https://nodemcu-build.com/), 1.5.4.1-final (frozen, for 512KB modules) with the default selection is working for this project.
 
 Program ESP8266 with the Arduino IDE:
-* Additional Board Administration URLs: http://arduino.esp8266.com/stable/package_esp8266com_index.json
+* Additional Board Administration URLs: http://arduino.esp8266.com/stable/package_esp8266com_index.json (find details here: http://www.mikrocontroller-elektronik.de/nodemcu-esp8266-tutorial-wlan-board-arduino-ide/)
 * Select COM Port.
 * Select Board "NodeMCU 1.0 (ESP-12E Module)" did it for me.
 * Add libraries "Adafruit Unified Sensor", "DHT sensor library"
