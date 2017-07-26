@@ -5,7 +5,7 @@ Program ESP8266 with the Arduino IDE:
 * Additional Board Administration URLs: http://arduino.esp8266.com/stable/package_esp8266com_index.json (find details here: http://www.mikrocontroller-elektronik.de/nodemcu-esp8266-tutorial-wlan-board-arduino-ide/)
 * Select COM Port.
 * Select Board "NodeMCU 1.0 (ESP-12E Module)" did it for me.
-* Add libraries "Adafruit Unified Sensor", "DHT sensor library"
+* Add libraries "esp8266", "Adafruit Unified Sensor", "DHT sensor library"
 
 Use [dweet.io](http://dweet.io) to push the sensor data (see [dweet_TempHumidity.ino](https://github.com/fbeckman/sensordatamap/blob/master/dweet_TempHumidity.ino) script in code section)
 
